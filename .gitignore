@@ -1,0 +1,2 @@
+# Nothing generated here is ignored: the prebuilt Sound3DFix.asi is committed on purpose,
+# so the fix can be installed without MinGW present. Rebuild it with ./build.sh.
